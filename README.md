@@ -86,8 +86,9 @@ C &nbsp;&nbsp;&nbsp; C++ &nbsp;&nbsp;&nbsp; Python &nbsp;&nbsp;&nbsp; JavaScript
   <img src="https://skillicons.dev/icons?i=arduino" width="48" alt="Arduino"/>
 </p>
 
-Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code &nbsp;&nbsp;&nbsp; Postman &nbsp;&nbsp;&nbsp; Thunder Client &nbsp;&nbsp;&nbsp; Arduino
+Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code &nbsp;&nbsp;&nbsp; Postman &nbsp;&nbsp;&nbsp; Arduino
 
+**API Testing:** Postman &nbsp; | &nbsp; Thunder Client
 
 
 ---
