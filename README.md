@@ -82,10 +82,11 @@ C &nbsp;&nbsp;&nbsp; C++ &nbsp;&nbsp;&nbsp; Python &nbsp;&nbsp;&nbsp; JavaScript
   <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/>
   <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/>
   <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=postman" width="48" alt="Postman"/>
   <img src="https://skillicons.dev/icons?i=arduino" width="48" alt="Arduino"/>
 </p>
 
-Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code &nbsp;&nbsp;&nbsp; Arduino
+Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code &nbsp;&nbsp;&nbsp; Postman &nbsp;&nbsp;&nbsp; Thunder Client &nbsp;&nbsp;&nbsp; Arduino
 
 
 
